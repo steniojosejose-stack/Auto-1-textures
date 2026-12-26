@@ -1,0 +1,7 @@
+Ilha Sao Esperanca v13
+
+Importe TODOS os .gltf na mesma posicao (0,0,0): cada um e um pedaco do mapa.
+geral.gltf tem o que atravessa o mapa inteiro e deve ficar sempre carregado.
+Os bloco_X_Y podem ser carregados/descarregados conforme a posicao do carro.
+Mantenha os .bin e a pasta texturas junto dos .gltf.
+Objetos COL_ = colisao.
