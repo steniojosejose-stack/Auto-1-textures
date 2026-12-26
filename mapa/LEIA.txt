@@ -1,4 +1,4 @@
-Ilha Sao Esperanca v13
+Ilha Sao Esperanca v15
 
 Importe TODOS os .gltf na mesma posicao (0,0,0): cada um e um pedaco do mapa.
 geral.gltf tem o que atravessa o mapa inteiro e deve ficar sempre carregado.
