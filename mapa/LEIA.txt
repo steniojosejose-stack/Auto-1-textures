@@ -8,3 +8,4 @@ Objetos COL_ = colisao.
 
 v17: 3 cidades novas (Lisboa, Roma, Praga), texturas 2K, navios detalhados, postes, correcoes de textura.
 v16: lojas 3D, rodovias 2 faixas por sentido, pontes novas, porto, quiosques, mais predios e casas.
+porto.gltf: porto remasterizado (bloco separado). Arvores mais verdes.
