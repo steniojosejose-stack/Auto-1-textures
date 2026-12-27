@@ -1,7 +1,9 @@
-Ilha Sao Esperanca v15
+Ilha Sao Esperanca v16
 
 Importe TODOS os .gltf na mesma posicao (0,0,0): cada um e um pedaco do mapa.
 geral.gltf tem o que atravessa o mapa inteiro e deve ficar sempre carregado.
 Os bloco_X_Y podem ser carregados/descarregados conforme a posicao do carro.
 Mantenha os .bin e a pasta texturas junto dos .gltf.
 Objetos COL_ = colisao.
+
+v16: lojas 3D, rodovias 2 faixas por sentido, pontes novas, porto, quiosques, mais predios e casas.
