@@ -1,14 +1,10 @@
-Ilha Sao Esperanca v16
+Ilha Sao Esperanca v18
 
 Importe TODOS os .gltf na mesma posicao (0,0,0): cada um e um pedaco do mapa.
-geral.gltf tem o que atravessa o mapa inteiro e deve ficar sempre carregado.
-Os bloco_X_Y podem ser carregados/descarregados conforme a posicao do carro.
-Mantenha os .bin e a pasta texturas junto dos .gltf.
+Mantenha os .bin e as pastas de texturas junto dos .gltf.
+geral.gltf fica sempre carregado. Os bloco_X_Y podem ser carregados conforme a posicao do carro.
 Objetos COL_ = colisao.
 
-v17: 3 cidades novas (Lisboa, Roma, Praga), texturas 2K, navios detalhados, postes, correcoes de textura.
-v16: lojas 3D, rodovias 2 faixas por sentido, pontes novas, porto, quiosques, mais predios e casas.
-porto.gltf: porto remasterizado (bloco separado). Arvores mais verdes.
-litoral_estradas.gltf: praias, piers, barcos, detalhes de estradas e pontes (carregar junto). Agua e asfalto novos.
-
-montanhas.gltf: montanhas remasterizadas. Carregar junto com os blocos, geral.gltf, porto.gltf e litoral_estradas.gltf.
+v18: Grand Canyon ligado ao resto da ilha por terreno de arenito e areia (canyon.gltf, canyon_estrada.gltf),
+estradas novas e pontes (estradas_novas.gltf, curvas.gltf), acostamentos (acostamento.gltf),
+Copacabana, Paris (paris.gltf, ligacao_paris.gltf) e lojas de Toquio (tokyo_lojas.gltf).
