@@ -14,3 +14,5 @@ v20: Copacabana ligada pelas duas pontas (copa_pontas, copa_trav; entradas de tr
 v21: Paris reconstruida (paris2.py + lojas.py): ruas sem saida removidas, bairro sul ligado, museu em quadra propria, postes parisienses, colunas, 2600 lojas e mesas nas calcadas.
 v22: curvas suaves nas ruas e no rio de Paris; removida a estrada em zigue-zague ao lado da rodovia norte.
 v23: balneario.gltf (Balneario Camboriu na costa oeste: orla, torres com sacadas, Senna Tower, lojas e restaurantes, FG Big Wheel, moles, marina, 3 ligacoes com a rodovia).
+v26: Copacabana com lojas 3D (copa_lojas.gltf) e palmeiras detalhadas; Balneario com entradas e boutiques VIP (bc_vip.gltf) e palmeiras imperiais.
+v27: duas montanhas com neve (everest.gltf) e mata (everest_mata.gltf); montanha antiga removida; objetos duplicados e terreno sobreposto corrigidos.
