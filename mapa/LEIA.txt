@@ -8,3 +8,9 @@ Objetos COL_ = colisao.
 v18: Grand Canyon ligado ao resto da ilha por terreno de arenito e areia (canyon.gltf, canyon_estrada.gltf),
 estradas novas e pontes (estradas_novas.gltf, curvas.gltf), acostamentos (acostamento.gltf),
 Copacabana, Paris (paris.gltf, ligacao_paris.gltf) e lojas de Toquio (tokyo_lojas.gltf).
+
+v19: conexoes.gltf (5 pontes novas e pontas de estrada fechadas), paris_lojas.gltf (comercios) e bairro novo em Paris (paris.gltf).
+v20: Copacabana ligada pelas duas pontas (copa_pontas, copa_trav; entradas de tras removidas), ruas limpas, predios flutuando corrigidos, Louvre/torre/Trocadero (paris_marcos.gltf, paris_janelas.bin), neon de Toquio (tokyo_neon.gltf) e placas em japones. Carregar todos os .gltf.
+v21: Paris reconstruida (paris2.py + lojas.py): ruas sem saida removidas, bairro sul ligado, museu em quadra propria, postes parisienses, colunas, 2600 lojas e mesas nas calcadas.
+v22: curvas suaves nas ruas e no rio de Paris; removida a estrada em zigue-zague ao lado da rodovia norte.
+v23: balneario.gltf (Balneario Camboriu na costa oeste: orla, torres com sacadas, Senna Tower, lojas e restaurantes, FG Big Wheel, moles, marina, 3 ligacoes com a rodovia).
